@@ -1,0 +1,72 @@
+{
+  "dataRoles": [
+    {
+      "displayName": "Category",
+      "name": "Category",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Frequency",
+      "name": "Frequency",
+      "kind": "Measure"
+    }
+  ],
+
+  "dataViewMappings": [
+    {
+      "categorical": {
+        "categories": {
+          "for": {
+            "in": "Category"
+          }
+        },
+        "values": {
+          "select": [
+            {
+              "bind": {
+                "to": "Frequency"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+
+  "objects": {
+    "paretoChart": {
+      "displayName": "Pareto Chart",
+      "properties": {
+        "barColor": {
+          "displayName": "Bar Color",
+          "type": { "fill": { "solid": { "color": true } } }
+        },
+        "lineColor": {
+          "displayName": "Cumulative Line Color",
+          "type": { "fill": { "solid": { "color": true } } }
+        },
+        "lineWidth": {
+          "displayName": "Line Width",
+          "type": { "numeric": true }
+        },
+        "chartTitle": {
+          "displayName": "Chart Title",
+          "type": { "text": true }
+        },
+        "xAxisTitle": {
+          "displayName": "X Axis Title",
+          "type": { "text": true }
+        },
+        "yAxisTitle": {
+          "displayName": "Y Axis Title",
+          "type": { "text": true }
+        },
+        "y2AxisTitle": {
+          "displayName": "Y2 Axis Title",
+          "type": { "text": true }
+        }
+      }
+    }
+  },
+  "privileges": []
+}
